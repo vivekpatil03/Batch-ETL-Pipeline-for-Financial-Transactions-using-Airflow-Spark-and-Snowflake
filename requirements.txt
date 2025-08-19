@@ -1,0 +1,9 @@
+.\.venv\Scripts\Activate.ps1
+
+$env:SPARK_HOME = "D:\DBDA_Projects\spark-3.4.2-bin-hadoop3\spark-3.4.2-bin-hadoop3"
+$env:PATH += ";D:\DBDA_Projects\spark-3.4.2-bin-hadoop3\spark-3.4.2-bin-hadoop3\bin"
+$env:HADOOP_HOME = "D:\DBDA_Projects\hadoop"
+$env:PYSPARK_PYTHON = "C:\Users\233181\AppData\Local\Programs\Python\Python312\python.exe"
+
+
+spark-submit --packages org.apache.hadoop:hadoop-aws:3.3.1,com.amazonaws:aws-java-sdk-bundle:1.11.1026 --jars D:\DBDA_Projects\JARs\spark-snowflake_2.12-2.16.0-spark_3.4.jar,D:\DBDA_Projects\JARs\snowflake-jdbc-3.13.32.jar main.py
